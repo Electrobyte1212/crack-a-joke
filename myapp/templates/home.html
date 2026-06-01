@@ -1,0 +1,18 @@
+<html></html>
+<head>
+    <title>Crack a Joke</title>
+</head>
+
+<body>
+<center>
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Crack a Joke</button>
+    </form>
+
+    {% for joke in jokes %}
+        <p>{{ joke }}</p>
+    {% endfor %}
+</center>
+</body>
+</html>
